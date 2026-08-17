@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#fefaf4"/>
+  <rect x="8" y="8" width="112" height="112" rx="18" fill="none" stroke="#c15a2c" stroke-width="6"/>
+  <text x="64" y="82" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="64" fill="#c15a2c" text-anchor="middle">TD</text>
+  <text x="64" y="108" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="16" fill="#9c4622" text-anchor="middle">DDSWAF</text>
+</svg>

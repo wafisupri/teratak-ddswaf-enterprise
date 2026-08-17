@@ -1,0 +1,17 @@
+{
+  "name": "Teratak DDSWAF Enterprise & Catering",
+  "short_name": "Teratak DDSWAF",
+  "description": "Local & kampong dishes from Teratak DDSWAF Enterprise & Catering.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fefaf4",
+  "theme_color": "#fefaf4",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
